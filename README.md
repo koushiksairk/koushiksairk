@@ -1,6 +1,6 @@
 ```bash
 $ whoami
-koushik — CS (Cybersecurity) @ Arizona State University ('27)
+Koushik Sai Chintha — CS (Cybersecurity) @ Arizona State University ('27)
 
 $ cat focus.txt
 - Penetration testing & offensive security (HTB Academy CPTS & TryHackMe)

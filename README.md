@@ -1,16 +1,24 @@
-## Hi there 👋
+```bash
+$ whoami
+koushik — CS (Cybersecurity) @ Arizona State University ('27)
 
-<!--
-**koushiksairk/koushiksairk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+$ cat focus.txt
+- Penetration testing & offensive security (HTB Academy CPTS & TryHackMe)
+- Network defense, vulnerability analysis & incident response
+- Systems programming, compilers & distributed networks
+- Status: Seeking Summer 2027 Cybersecurity / SWE internships
+```
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Toolbox
+
+* **Security & Network Tools:** `Kali Linux` `Linux CLI` `Nmap` `Wireshark` `tcpdump` `Metasploit` `Gobuster` `Shodan` `LinEnum` `SIEM` `Cisco Packet Tracer`
+* **Programming & Scripting:** `C` `C++` `Python` `Java` `SQL` `Bash` `Shell Scripting`
+* **Domains & Frameworks:** `Vulnerability Analysis` `Network Defense` `Incident Response` `Digital Forensics` `Cryptography` `IAM` `Risk Management` `OWASP Top 10` `NIST CSF`
+
+---
+
+### Links
+
+[LinkedIn](https://www.linkedin.com/in/koushik-sai-chintha/) · [Email](mailto:kchinth5@asu.edu) · [Hack The Box](https://profile.hackthebox.com) · [TryHackMe](https://tryhackme.com/p/ckoushiksai)
